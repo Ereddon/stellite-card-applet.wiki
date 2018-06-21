@@ -1,5 +1,3 @@
-# Security Design
-
 ## DRAFT 1
 
 ![](https://s8.postimg.cc/tl3yzto4l/Stellite_Card_draft_01-1.png)

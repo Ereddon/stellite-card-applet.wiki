@@ -7,4 +7,4 @@
 
 ## DRAFT 2
 
-https://s8.postimg.cc/frfmasiol/Stellite_Card_txs_model_draft_02_rev2.png
+![](https://s8.postimg.cc/frfmasiol/Stellite_Card_txs_model_draft_02_rev2.png)

@@ -1,4 +1,4 @@
-A javacard applet for secure, low cost hardware wallet for StellitePay
+StellitePay solution for secure, low cost hardware wallet.
 
 This project is an attempt to create low cost, end to end secure hardware wallet, to be able to do transaction with StellitePay. By using [Javacard](https://en.wikipedia.org/wiki/Java_Card), we could implement basic data storage and cryptographical task securely in within card.
 
